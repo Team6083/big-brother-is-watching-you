@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM node:26-slim
+FROM node:26.15.1-slim
 
 ENV NODE_ENV=production
 WORKDIR /app
